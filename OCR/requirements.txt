@@ -1,0 +1,14 @@
+playwright
+easyocr
+opencv-python
+sqlalchemy
+python-dotenv
+pydantic
+pydantic-settings
+rapidfuzz
+loguru 
+PyMuPDF
+pytesseract
+python-multipart
+fastapi
+uvicorn
